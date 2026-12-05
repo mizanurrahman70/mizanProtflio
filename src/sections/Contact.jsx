@@ -6,7 +6,7 @@ import { profile } from "../data/portfolio";
 import { socialLinks } from "../components/socialLinks";
 
 const inputClass =
-  "w-full rounded-xl border border-line/10 bg-ink/60 px-4 py-3 text-fg placeholder:text-muted/60 transition focus:border-accent/60 focus:outline-none focus:ring-2 focus:ring-accent/20";
+  "w-full rounded-xl border border-line/10 bg-ink/60 px-4 py-3.5 text-base text-fg placeholder:text-muted/60 transition focus:border-accent/60 focus:outline-none focus:ring-2 focus:ring-accent/20";
 
 const Contact = () => {
   const [copied, setCopied] = useState(false);
@@ -32,27 +32,33 @@ const Contact = () => {
   };
 
   return (
-    <section id="contact" className="relative overflow-hidden border-t border-line/[0.06] py-24 sm:py-32">
+    <section id="contact" className="section-pad relative overflow-hidden border-t border-line/[0.06]">
       <div aria-hidden className="pointer-events-none absolute -bottom-40 left-1/2 h-[420px] w-[720px] -translate-x-1/2 rounded-full bg-accent/10 blur-[120px]" />
 
-      <div className="container-x relative grid gap-12 lg:grid-cols-2 lg:gap-16">
+      <div className="container-x relative grid grid-cols-1 gap-12 lg:grid-cols-2 lg:gap-16">
         <Reveal>
-          <p className="eyebrow">
-            <span className="text-muted">06 /</span> Contact
+          <p className="eyebrow flex items-center gap-3">
+            <span className="font-mono text-muted">06</span>
+            <span aria-hidden className="h-px w-8 bg-accent/60" />
+            Contact
           </p>
-          <h2 className="mt-3 font-display text-4xl font-semibold tracking-tight sm:text-5xl">
-            Let&apos;s build something <span className="text-accent">real</span>.
+          <h2 className="mt-4 font-display text-[2.6rem] font-bold leading-[1.02] tracking-tight sm:text-6xl lg:text-7xl">
+            Let&apos;s build something <span className="text-accent">real.</span>
           </h2>
-          <p className="mt-5 max-w-md leading-relaxed text-muted">
-            I&apos;m open to frontend and full-stack roles, remote or on-site. If you have a product
-            that needs an owner, I&apos;d like to hear about it.
+          <p className="mt-6 max-w-md text-lg leading-relaxed text-muted">
+            I&apos;m open to frontend and full-stack roles, Shopify projects and freelance work, remote
+            or on-site. If you have a product that needs an owner, I&apos;d like to hear about it.
           </p>
+          <span className="mt-6 inline-flex items-center gap-2 rounded-full border border-accent/25 bg-accent/[0.07] px-3.5 py-1.5 text-sm text-accent">
+            <span className="h-2 w-2 animate-pulse rounded-full bg-accent motion-reduce:animate-none" />
+            Usually replies within 24 hours
+          </span>
 
-          <ul className="mt-10 space-y-3">
+          <ul className="mt-10 space-y-4 text-lg">
             <li className="flex items-center gap-3">
-              <a href={`mailto:${profile.email}`} className="group inline-flex min-w-0 items-center gap-3 text-fg hover:text-accent">
+              <a href={`mailto:${profile.email}`} className="group inline-flex min-w-0 items-center gap-3 break-all text-fg hover:text-accent">
                 <HiOutlineMail className="shrink-0 text-xl text-accent" />
-                <span className="truncate">{profile.email}</span>
+                <span className="break-all">{profile.email}</span>
               </a>
               <button
                 type="button"
@@ -68,7 +74,7 @@ const Contact = () => {
                 <HiOutlinePhone className="text-xl text-accent" /> {profile.phone}
               </a>
             </li>
-            <li className="inline-flex items-center gap-3 text-muted">
+            <li className="flex items-center gap-3 text-muted">
               <HiOutlineLocationMarker className="text-xl text-accent" /> {profile.location}
             </li>
           </ul>
@@ -83,7 +89,11 @@ const Contact = () => {
         </Reveal>
 
         <Reveal delay={120}>
-          <form onSubmit={onSubmit} className="card space-y-4 p-6 backdrop-blur sm:p-8">
+          <form onSubmit={onSubmit} className="card space-y-5 p-7 shadow-[0_30px_80px_-40px_rgb(var(--accent)/0.35)] backdrop-blur sm:p-10">
+            <div>
+              <h3 className="font-display text-2xl font-semibold">Send a message</h3>
+              <p className="mt-1 text-muted">Tell me about the role or project.</p>
+            </div>
             <div>
               <label htmlFor="name" className="mb-2 block text-sm text-muted">Name</label>
               <input id="name" name="name" required value={form.name} onChange={onChange} className={inputClass} placeholder="Your name" />

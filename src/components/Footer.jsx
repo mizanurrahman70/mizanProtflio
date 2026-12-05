@@ -5,7 +5,7 @@ const Footer = () => (
   <footer className="border-t border-line/[0.06]">
     <div className="container-x flex flex-col items-center justify-between gap-4 py-8 text-sm text-muted sm:flex-row">
       <p>
-        © {new Date().getFullYear()} {profile.name}. Built with React & Tailwind.
+        © {new Date().getFullYear()} {profile.name}.
       </p>
       <div className="flex items-center gap-1">
         {socialLinks.map(({ href, label, Icon }) => (
