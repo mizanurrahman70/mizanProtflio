@@ -26,7 +26,7 @@ const About = () => (
         </p>
         <p className="mt-6 text-lg leading-relaxed text-muted">{profile.summaryMore}</p>
         <div className="mt-auto flex flex-wrap gap-3 pt-8">
-          <a href={profile.resume} target="_blank" rel="noreferrer" className="btn-primary">
+          <a href={profile.resume} download="Md_Mizanur_Rahman_Resume.pdf" className="btn-primary">
             <HiOutlineDocumentText size={18} /> Download resume
           </a>
           <a href="#contact" className="btn-ghost">
