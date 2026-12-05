@@ -123,6 +123,19 @@ body {
 }
 .marquee:hover .marquee-track { animation-play-state: paused; }
 
+/* Hero portrait: no frame, edges fade into the page background.
+   With a transparent cutout PNG the mask simply softens the bottom edge. */
+.hero-portrait {
+  -webkit-mask-image:
+    radial-gradient(ellipse 58% 62% at 52% 50%, #000 45%, transparent 100%),
+    linear-gradient(to bottom, #000 70%, transparent 98%);
+  -webkit-mask-composite: source-in;
+  mask-image:
+    radial-gradient(ellipse 58% 62% at 52% 50%, #000 45%, transparent 100%),
+    linear-gradient(to bottom, #000 70%, transparent 98%);
+  mask-composite: intersect;
+}
+
 /* Hero rotating role */
 @keyframes role-in {
   from { opacity: 0; transform: translateY(40%); filter: blur(4px); }

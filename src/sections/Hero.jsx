@@ -72,7 +72,7 @@ const Hero = () => {
 
           <h1 className="mt-5 font-display font-bold leading-[1.02] tracking-tight">
             <span className="block text-[2.75rem] sm:text-6xl lg:text-7xl xl:text-[5.5rem]">
-              Hi, I&apos;m {profile.shortName}<span className="text-accent">.</span>
+              Hi, I&apos;m {profile.shortName}
             </span>
             <span className="block text-[2.75rem] text-muted sm:text-6xl lg:text-7xl xl:text-[5.5rem]">
               I am a
@@ -89,7 +89,7 @@ const Hero = () => {
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-3">
-            <a href="#contact" className="btn-primary group !pl-2">
+            <a href="#contact" className="btn-primary group !py-[7px] !pl-[7px]">
               <span className="grid h-8 w-8 place-items-center rounded-full bg-ink text-accent transition-transform group-hover:translate-x-0.5">
                 <HiArrowRight />
               </span>
@@ -104,32 +104,39 @@ const Hero = () => {
           </div>
         </div>
 
-        {/* Right: portrait */}
-        <div className="order-1 mx-auto w-full max-w-[300px] sm:max-w-[380px] lg:order-2 lg:mr-0 lg:max-w-[500px]">
+        {/* Right: frameless portrait that fades into the page */}
+        <div className="order-1 mx-auto w-full max-w-[320px] sm:max-w-[420px] lg:order-2 lg:mr-0 lg:max-w-[560px]">
           <div className="relative">
-            <div aria-hidden className="absolute -inset-3 rotate-2 rounded-[2.2rem] border border-accent/20" />
-            <div className="relative aspect-square overflow-hidden rounded-[2rem] border border-line/10 bg-[#111]">
-              <img
-                src={portrait}
-                alt="Portrait of Md Mizanur Rahman"
-                className="h-full w-full object-cover object-top"
-              />
-              <div aria-hidden className="absolute inset-x-0 bottom-0 h-1/3 bg-gradient-to-t from-black/70 to-transparent" />
-              <a
-                href={profile.companyLink}
-                target="_blank"
-                rel="noreferrer"
-                className="absolute bottom-4 left-4 right-4 rounded-2xl border border-white/10 bg-black/55 px-4 py-3 text-white backdrop-blur-md hover:border-accent/50"
-              >
-                <span className="block font-mono text-[10px] uppercase tracking-widest text-white/60">Currently</span>
-                <span className="mt-0.5 block text-sm font-medium">{profile.role} @ {profile.company}</span>
-              </a>
-            </div>
+            {/* soft accent glow behind the figure */}
+            <div aria-hidden className="absolute inset-x-[12%] bottom-[8%] top-[18%] rounded-full bg-accent/20 blur-[90px]" />
 
-            {/* sticker label, like a handwritten tag */}
-            <span className="absolute -left-4 top-10 -rotate-6 rounded-full bg-accent px-4 py-1.5 font-display text-sm font-semibold text-ink shadow-lg sm:-left-8">
-              Hey, that&apos;s me!
+            <img
+              src={portrait}
+              alt="Portrait of Md Mizanur Rahman"
+              className="hero-portrait relative aspect-square w-full object-cover object-top"
+            />
+
+            {/* small pointer tag on the figure, like the reference */}
+            <span className="absolute -left-[4%] top-[34%] hidden items-center gap-2 sm:inline-flex lg:-left-[16%]">
+              <span className="rounded-lg border border-line/10 bg-ink/70 px-3 py-1.5 font-display text-sm font-medium text-fg shadow-lg backdrop-blur-md">
+                Hey, that&apos;s me!
+              </span>
+              <span aria-hidden className="h-px w-6 bg-fg/40 sm:w-10" />
+              <span aria-hidden className="h-2 w-2 rounded-full bg-accent shadow-[0_0_0_4px_rgb(var(--accent)/0.2)]" />
             </span>
+
+            {/* current role chip */}
+            <a
+              href={profile.companyLink}
+              target="_blank"
+              rel="noreferrer"
+              className="absolute bottom-[6%] right-0 rounded-2xl border border-line/10 bg-ink/70 px-4 py-3 shadow-xl backdrop-blur-md transition-colors hover:border-accent/50 sm:right-[2%]"
+            >
+              <span className="block font-mono text-[10px] uppercase tracking-widest text-muted">Currently</span>
+              <span className="mt-0.5 block text-sm font-medium text-fg">
+                {profile.role} @ <span className="text-accent">{profile.company}</span>
+              </span>
+            </a>
           </div>
         </div>
       </div>

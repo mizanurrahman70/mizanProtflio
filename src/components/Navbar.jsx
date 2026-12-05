@@ -90,7 +90,6 @@ const Navbar = () => {
       <nav className="container-x flex h-16 items-center justify-between">
         <a href="#top" className="font-display text-lg font-semibold tracking-tight">
           {profile.shortName}
-          <span className="text-accent">.</span>
         </a>
 
         <ul className="hidden items-center gap-1 md:flex">
