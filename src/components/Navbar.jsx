@@ -10,6 +10,22 @@ const links = [
   { id: "contact", label: "Contact" },
 ];
 
+const LocalTime = () => {
+  const fmt = () =>
+    new Date().toLocaleTimeString("en-US", { timeZone: "Asia/Dhaka", hour: "numeric", minute: "2-digit" });
+  const [time, setTime] = useState(fmt);
+  useEffect(() => {
+    const id = setInterval(() => setTime(fmt()), 30000);
+    return () => clearInterval(id);
+  }, []);
+  return (
+    <span className="hidden items-center gap-2 rounded-full border border-line/10 px-3 py-1.5 font-mono text-[11px] text-muted lg:inline-flex">
+      <span className="text-muted/70">Local time</span>
+      <span className="text-fg">{time}</span>
+    </span>
+  );
+};
+
 const Navbar = () => {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
@@ -93,6 +109,7 @@ const Navbar = () => {
         </ul>
 
         <div className="flex items-center gap-2">
+          <LocalTime />
           <button
             type="button"
             onClick={toggleTheme}
