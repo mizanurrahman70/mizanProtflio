@@ -41,7 +41,7 @@ const NotebookCard = ({ role }) => (
     </div>
     <div className="rounded-2xl bg-fg px-6 pb-4 pt-6 shadow-[0_20px_60px_-15px_rgb(0_0_0/0.5)] sm:px-9 sm:pb-5 sm:pt-8">
       <p className="sr-only">{roles.join(", ")}</p>
-      <span aria-hidden className="grid whitespace-nowrap font-display text-[2rem] font-bold leading-[1.1] tracking-tight text-ink sm:text-5xl lg:text-6xl">
+      <span aria-hidden className="grid whitespace-nowrap font-display text-[1.75rem] min-[400px]:text-[2rem] font-bold leading-[1.1] tracking-tight text-ink sm:text-5xl lg:text-6xl">
         {/* longest role reserves the width so the card doesn't jump */}
         <span className="invisible col-start-1 row-start-1">{longestRole}</span>
         <span key={role} className="role-in col-start-1 row-start-1">
@@ -136,7 +136,7 @@ const Hero = () => {
 
       {/* Bottom strip */}
       <div className="container-x relative mt-14 sm:mt-16">
-        <div className="flex flex-col items-start gap-4 border-t border-line/[0.08] pt-6 sm:flex-row sm:items-center sm:justify-between">
+        <div className="flex flex-col items-start gap-4 border-t border-line/[0.08] pt-6 sm:flex-row sm:flex-wrap sm:items-center sm:justify-between">
           <span className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.2em] text-fg">
             <span className="relative flex h-2 w-2">
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent opacity-60 motion-reduce:hidden" />

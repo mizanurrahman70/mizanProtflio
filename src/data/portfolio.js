@@ -57,11 +57,10 @@ export const experience = [
     link: "https://traideas.com/",
     summary:
       "Software and AI-automation company delivering web products and e-commerce solutions for clients.",
-    points: [
-      "Own software projects end to end, from requirements and UI/UX design through development, testing and production release.",
-      "Manage the company's Shopify projects, including store setup, theme customization, product catalogs and launch, helping clients start selling online.",
-      "Turn client requirements into production-ready features, supporting on-time delivery of company projects.",
-      "Work with the team to maintain code quality and consistent UI across projects, and fix issues in live products.",
+    impact: [
+      { title: "End-to-end ownership", text: "From requirements and UI/UX design through testing and production release." },
+      { title: "Shopify lead", text: "Store setup, themes, product catalogs and launch for client stores." },
+      { title: "On-time delivery", text: "Client requirements turned into production-ready features." },
     ],
     tech: ["React", "Next.js", "TypeScript", "Shopify", "Tailwind CSS"],
   },
@@ -72,12 +71,10 @@ export const experience = [
     link: "https://www.wabfoundation.org.bd/",
     summary:
       "Live non-profit platform with donation campaigns, a blood donor network, blogs, a gallery, membership and an admin dashboard.",
-    points: [
-      "Developed the entire frontend independently, from architecture to live deployment, serving real users in production.",
-      "Built donation campaigns with progress tracking and local payment integration (SSLCommerz, bKash, Nagad), enabling the foundation to collect donations online.",
-      "Implemented full English and Bengali language support with automatic font switching, making the platform accessible to a wider local audience.",
-      "Built a complete admin dashboard for campaigns, blogs, users, roles, permissions, media and payments, so the team can manage the platform without developer support.",
-      "Designed a secure production architecture with server-side actions, authentication middleware and automatic token refresh.",
+    impact: [
+      { title: "Solo frontend", text: "Built everything from architecture to live deployment, serving real users." },
+      { title: "Online donations", text: "Campaigns with progress tracking via SSLCommerz, bKash and Nagad." },
+      { title: "Bilingual + admin", text: "English / Bengali support and a full admin dashboard for the team." },
     ],
     tech: ["Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui", "next-intl", "React Hook Form", "Recharts", "Framer Motion"],
   },
@@ -89,11 +86,10 @@ export const experience = [
     project: "Zaplane — Automation Platform",
     summary:
       "Trigger-based automation platform that lets users build custom workflows, similar to Bit Flow and OttoKit.",
-    points: [
-      "Held full frontend responsibility for the platform, owning all frontend decisions from architecture to production release.",
-      "Built a visual workflow builder with open-source React Flow (no Pro license), including custom node types, edge logic and drag-and-drop, saving the company paid license costs.",
-      "Designed and developed the full UI from scratch and delivered the complete project independently.",
-      "Built the GameEngine frontend from scratch and contributed to Zen Booking, QuizPress, Zan Community and Zan Board.",
+    impact: [
+      { title: "Sole frontend owner", text: "Every frontend decision on Zaplane, from architecture to release." },
+      { title: "Visual workflow builder", text: "Custom nodes and edges on open-source React Flow, with no paid license." },
+      { title: "Across the suite", text: "Built GameEngine from scratch; shipped on Zen Booking, QuizPress and more." },
     ],
     tech: ["React", "React Flow", "TypeScript", "Redux", "Tailwind CSS"],
   },
@@ -105,11 +101,10 @@ export const experience = [
     project: "aBlocks — WordPress Gutenberg Block Plugin",
     summary:
       "A three-month internship learning the codebase, fixing real bugs and shipping features on a publicly released block plugin, before moving into a full-time role.",
-    points: [
-      "Built new Gutenberg blocks from scratch: Table, Social Share, Notice and Filterable Gallery.",
-      "Improved the existing Menu Block and its advanced features, enhancing usability and developer extensibility.",
-      "Implemented Container, Grid and Flex layout systems, giving users flexible page-building options.",
-      "Resolved 60+ bugs and shipped many feature improvements, improving the plugin's stability for live users.",
+    impact: [
+      { title: "New blocks", text: "Table, Social Share, Notice and Filterable Gallery, built from scratch." },
+      { title: "Layout systems", text: "Container, Grid and Flex for flexible page building." },
+      { title: "60+ bugs resolved", text: "Improved stability for a plugin used by live users." },
     ],
     tech: ["React", "WordPress", "Gutenberg", "JavaScript"],
   },

@@ -35,14 +35,14 @@ const Contact = () => {
     <section id="contact" className="section-pad relative overflow-hidden border-t border-line/[0.06]">
       <div aria-hidden className="pointer-events-none absolute -bottom-40 left-1/2 h-[420px] w-[720px] -translate-x-1/2 rounded-full bg-accent/10 blur-[120px]" />
 
-      <div className="container-x relative grid gap-12 lg:grid-cols-2 lg:gap-16">
+      <div className="container-x relative grid grid-cols-1 gap-12 lg:grid-cols-2 lg:gap-16">
         <Reveal>
           <p className="eyebrow flex items-center gap-3">
             <span className="font-mono text-muted">06</span>
             <span aria-hidden className="h-px w-8 bg-accent/60" />
             Contact
           </p>
-          <h2 className="mt-4 font-display text-5xl font-bold leading-[1.02] tracking-tight sm:text-6xl lg:text-7xl">
+          <h2 className="mt-4 font-display text-[2.6rem] font-bold leading-[1.02] tracking-tight sm:text-6xl lg:text-7xl">
             Let&apos;s build something <span className="text-accent">real.</span>
           </h2>
           <p className="mt-6 max-w-md text-lg leading-relaxed text-muted">
@@ -56,9 +56,9 @@ const Contact = () => {
 
           <ul className="mt-10 space-y-4 text-lg">
             <li className="flex items-center gap-3">
-              <a href={`mailto:${profile.email}`} className="group inline-flex min-w-0 items-center gap-3 text-fg hover:text-accent">
+              <a href={`mailto:${profile.email}`} className="group inline-flex min-w-0 items-center gap-3 break-all text-fg hover:text-accent">
                 <HiOutlineMail className="shrink-0 text-xl text-accent" />
-                <span className="truncate">{profile.email}</span>
+                <span className="break-all">{profile.email}</span>
               </a>
               <button
                 type="button"
@@ -74,7 +74,7 @@ const Contact = () => {
                 <HiOutlinePhone className="text-xl text-accent" /> {profile.phone}
               </a>
             </li>
-            <li className="inline-flex items-center gap-3 text-muted">
+            <li className="flex items-center gap-3 text-muted">
               <HiOutlineLocationMarker className="text-xl text-accent" /> {profile.location}
             </li>
           </ul>
